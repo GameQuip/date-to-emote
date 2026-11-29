@@ -1,8 +1,8 @@
 <!-- EMOJI_CLOCK_START -->
-### 🗓️ Today is 29 November 2026
-# 🛕
-**Daily Emoji:** Hindu Temple  
-**Day:** 333 / 365  
+### 🗓️ Today is 30 November 2026
+# 🕍
+**Daily Emoji:** Synagogue  
+**Day:** 334 / 365  
 <!-- EMOJI_CLOCK_END -->
 
 ---
